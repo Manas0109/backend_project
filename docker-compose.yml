@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  # Database service placeholder
+  postgres:
+    image: postgres:14
+    # Configuration will be added later
+
+  # Redis service placeholder
+  redis:
+    image: redis:7
+    # Configuration will be added later
+
+  # Application service placeholder
+  app:
+    build: .
+    # Configuration will be added later

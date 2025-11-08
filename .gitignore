@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.idea/
+venv/
+.env
+instance/
+*.sqlite3
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.envrc
+.venv/
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pyright
+typings/
+
+# mypy
+.mypy_cache/
+
+# VS Code
+.vscode/
