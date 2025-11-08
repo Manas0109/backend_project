@@ -5,4 +5,6 @@ app = FastAPI(title="Backend Project")
 
 @app.get("/")
 async def root():
-    return {"message": "Hello from backend_project"}
+    return {"message": "HI from backend_project"}
+
+
